@@ -1,7 +1,5 @@
 # Install Permux
 
-**DISCORD: https://discord.gg/pafDjQYcC8**
-
 **I'M NOT RESPONSIBLE FOR ANY BRICK ETC**
 
 For the **ASUS Chromebook CM14 (CM1406, MediaTek MT8189)** only.
