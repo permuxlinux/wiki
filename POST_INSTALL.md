@@ -4,7 +4,7 @@ Here is the post-install guide.
 
 ## 1. Installing TLP-RDW
 
-For Debian 13 KDE. TLP replaces `power-profiles-daemon` (keep `upower`, KDE needs it).
+For Debian 13 KDE. TLP replaces `power-profiles-daemon`.
 
 ```bash
 sudo tee /etc/apt/sources.list.d/backports.sources > /dev/null <<EOF
